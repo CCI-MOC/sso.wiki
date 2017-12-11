@@ -7,6 +7,7 @@ The Mass Open Cloud SSO system is composed of the following pieces:
 
 # Flow
 [[images/SSO Diagram.png]]
+
 0. User/application requests authentication.
 1. User is redirected and presented with a login page in Keycloak. He selects “University Login”.
 2. User is redirected to the simpleSAMLidp, Shibboleth requests authentication.
