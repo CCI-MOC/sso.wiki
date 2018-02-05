@@ -31,6 +31,6 @@ The Mass Open Cloud SSO system is composed of the following pieces:
 2. Copy `hosts.ini.sample` to `hosts.ini`.
 3. Replace the IP addresses in `hosts.ini` with the address of the servers. (Note: Address must be accessible from the machine running ansible from.)
 4. Run `ansible-playbook -i hosts.ini mysql.yml` for preparing the database.
-5. Run `ansible-playbook -i hosts.ini keycloak.yml` for deploying Keycloak.
+5. Run `ansible-playbook -i hosts.ini sso.yml` for deploying Keycloak.
 5. Run `ansible-playbook -i hosts.ini shibboleth.yml` for deploying Shibboleth.
 6. Run `ansible-playbook -i hosts.ini simplesaml.yml` for deploying simpleSAMLphp.
